@@ -1,0 +1,39 @@
+# Planning docs — local only, not shipped
+/ARCHITECTURE.md
+/DECISIONS.md
+/MEMORY.md
+/PRD.md
+/PROJECT_BIBLE.md
+/PROMPTS.md
+/RULES.md
+/TASKS.md
+
+# Raw AI research dumps — inputs, not the plan
+/qwen research Building the Universal Aggregator_ An Architectural Blueprint for Synthesizing Price, Spec, and Sentiment Data.md
+/claudes md files/deep-research-report chat gpt.md
+/claudes md files/deepseek.md
+/claudes md files/gemini.md
+
+# Secrets — never commit (RULES.md #15)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
